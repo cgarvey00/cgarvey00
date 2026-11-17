@@ -4,7 +4,7 @@
 
 I'm a software engineer based in Northern Ireland with a passion for backend engineering, full-stack development, problem solving, financial technology, data-driven systems, and building scalable applications.
 
-Currently working within the FinTech sector, supporting enterprise financial systems and market data solutions while continuously expanding my expertise in software engineering, data engineering, and cloud technologies.
+Currently working within the FinTech sector with over a year of professional experience, supporting enterprise financial systems and market data solutions while continuously expanding my expertise in software engineering, data engineering, and cloud technologies.
 
 ---
 
